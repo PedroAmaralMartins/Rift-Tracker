@@ -1,0 +1,3 @@
+# data/mapper
+# Funções de extensão que convertem DTO -> model de domínio (ex.:
+# fun AccountDto.toDomain(): SummonerProfile). A UI nunca deve enxergar um DTO.

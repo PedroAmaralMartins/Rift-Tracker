@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/cardRegion"
+    android:layout_width="@dimen/region_selector_item_size"
+    android:layout_height="@dimen/region_selector_item_size"
+    android:layout_margin="@dimen/region_selector_item_margin"
+    android:clickable="true"
+    android:focusable="true"
+    app:cardBackgroundColor="@android:color/transparent"
+    app:cardCornerRadius="@dimen/region_selector_corner_radius"
+    app:cardElevation="0dp"
+    app:rippleColor="@android:color/white"
+    app:strokeColor="@android:color/white"
+    app:strokeWidth="@dimen/region_selector_stroke_width">
+
+    <TextView
+        android:id="@+id/tvRegion"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:textColor="@android:color/white"
+        android:textSize="@dimen/region_selector_text_size"
+        android:textStyle="bold"
+        tools:text="BR" />
+
+</com.google.android.material.card.MaterialCardView>

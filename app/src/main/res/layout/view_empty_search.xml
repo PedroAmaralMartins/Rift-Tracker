@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageButton
+        android:id="@+id/btnArrowBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@color/material_on_background_disabled"
+        android:src="@drawable/ic_arrow_back"
+        android:contentDescription="@string/button_to_return"
+        android:layout_margin="@dimen/spacing_xl"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvPlayerName"
+        style="@style/TextAppearance.RiftTracker.SheetTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/id_player"
+        android:layout_marginTop="@dimen/spacing_xl"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/btnArrowBack"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvRegion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/region"
+        android:textAllCaps="true"
+        style="@style/TextAppearance.RiftTracker.BodySmall"
+        app:layout_constraintEnd_toEndOf="@+id/tvPlayerName"
+        app:layout_constraintStart_toStartOf="@+id/tvPlayerName"
+        app:layout_constraintTop_toBottomOf="@+id/tvPlayerName" />
+
+    <ImageButton
+        android:id="@+id/btnMoreOptions"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@color/material_on_background_disabled"
+        android:src="@drawable/ic_more_vert"
+        android:contentDescription="@string/more_option"
+        android:layout_margin="@dimen/spacing_xl"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:id="@+id/dividerHeader"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:background="@color/rift_surface_variant"
+        android:layout_marginTop="@dimen/spacing_xxs"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvRegion" />
+
+    <ImageView
+        android:id="@+id/imgViewID"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:background="@drawable/icon_container"
+        android:src="@drawable/ic_person_cancel"
+        android:contentDescription="@string/summoner_image_not_found"
+        android:padding="@dimen/spacing_lg"
+        android:layout_marginTop="200dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/dividerHeader" />
+
+    <TextView
+        android:id="@+id/textView"
+        style="@style/TextAppearance.RiftTracker.SheetTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_xl"
+        android:text="@string/summoner_not_found"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/imgViewID" />
+
+    <TextView
+        android:id="@+id/tvAccountNotFound"
+        style="@style/TextAppearance.RiftTracker.BodySmall"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_marginTop="@dimen/spacing_xxs"
+        android:text="@string/account_not_found"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnBackToSearch"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/back_to_search"
+        app:icon="@drawable/ic_arrow_back"
+        android:layout_marginTop="@dimen/spacing_xl"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvAccountNotFound" />
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

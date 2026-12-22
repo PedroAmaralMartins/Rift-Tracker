@@ -1,0 +1,3 @@
+# data/remote/api
+# Interfaces do Retrofit (métodos @GET/@POST) que descrevem os endpoints da
+# Riot API e do Data Dragon. Só a assinatura, sem lógica.

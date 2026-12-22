@@ -1,0 +1,3 @@
+# data/repository
+# Implementações das interfaces de domain/repository: chamam a API (via
+# data/remote/api), convertem com o mapper e devolvem models de domain.

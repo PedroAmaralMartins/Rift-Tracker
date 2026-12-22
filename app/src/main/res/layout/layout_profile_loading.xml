@@ -1,0 +1,123 @@
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/spacing_lg">
+
+        <View
+            android:id="@+id/skAvatar"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:background="@drawable/bg_skeleton"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <View
+            android:id="@+id/skName"
+            android:layout_width="0dp"
+            android:layout_height="14dp"
+            android:layout_marginStart="@dimen/spacing_lg"
+            android:layout_marginEnd="80dp"
+            android:background="@drawable/bg_skeleton"
+            app:layout_constraintBottom_toTopOf="@id/skTag"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/skAvatar"
+            app:layout_constraintTop_toTopOf="@id/skAvatar"
+            app:layout_constraintVertical_chainStyle="packed" />
+
+        <View
+            android:id="@+id/skTag"
+            android:layout_width="56dp"
+            android:layout_height="10dp"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:background="@drawable/bg_skeleton"
+            app:layout_constraintBottom_toBottomOf="@id/skAvatar"
+            app:layout_constraintStart_toStartOf="@id/skName"
+            app:layout_constraintTop_toBottomOf="@id/skName" />
+
+        <View
+            android:id="@+id/skButton"
+            android:layout_width="110dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="@dimen/spacing_md"
+            android:background="@drawable/bg_skeleton"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/skAvatar" />
+
+        <View
+            android:id="@+id/skRankCard"
+            android:layout_width="0dp"
+            android:layout_height="118dp"
+            android:layout_marginTop="@dimen/spacing_lg"
+            android:background="@drawable/bg_skeleton"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/skButton" />
+
+        <TextView
+            android:id="@+id/skChampionsTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xl"
+            android:text="@string/profile_top_champions"
+            android:textAppearance="@style/TextAppearance.RiftTracker.LabelUppercase"
+            android:textColor="@color/rift_on_surface_muted"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/skRankCard" />
+
+        <View
+            android:id="@+id/skChamp1"
+            android:layout_width="92dp"
+            android:layout_height="88dp"
+            android:layout_marginTop="@dimen/spacing_md"
+            android:background="@drawable/bg_skeleton"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/skChampionsTitle" />
+
+        <View
+            android:id="@+id/skChamp2"
+            android:layout_width="92dp"
+            android:layout_height="88dp"
+            android:layout_marginStart="@dimen/spacing_sm"
+            android:background="@drawable/bg_skeleton"
+            app:layout_constraintStart_toEndOf="@id/skChamp1"
+            app:layout_constraintTop_toTopOf="@id/skChamp1" />
+
+        <View
+            android:id="@+id/skChamp3"
+            android:layout_width="92dp"
+            android:layout_height="88dp"
+            android:layout_marginStart="@dimen/spacing_sm"
+            android:background="@drawable/bg_skeleton"
+            app:layout_constraintStart_toEndOf="@id/skChamp2"
+            app:layout_constraintTop_toTopOf="@id/skChamp1" />
+
+
+        <TextView
+            android:id="@+id/skMatchesTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xl"
+            android:text="@string/profile_last_matches"
+            android:textAppearance="@style/TextAppearance.RiftTracker.LabelUppercase"
+            android:textColor="@color/rift_on_surface_muted"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/skChamp1" />
+
+        <View
+            android:id="@+id/skMatch1"
+            android:layout_width="0dp"
+            android:layout_height="96dp"
+            android:layout_marginTop="@dimen/spacing_md"
+            android:background="@drawable/bg_skeleton"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/skMatchesTitle" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>

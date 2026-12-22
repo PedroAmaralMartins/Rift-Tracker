@@ -1,0 +1,4 @@
+# core/util
+# Extensões pequenas e reutilizáveis: View.isVisible/gone, formatadores (ex.:
+# data da partida, KDA), e um helper para coletar StateFlow com
+# repeatOnLifecycle sem repetir o boilerplate em todo Fragment.

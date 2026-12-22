@@ -1,0 +1,6 @@
+# core/network
+# Aqui vive a configuração de rede: OkHttpClient (com interceptors, ex.: log e a
+# API key da Riot), as instâncias do Retrofit (uma para a Riot API, outra para o
+# Data Dragon) e um ApiResult<T> (sealed class Success/Error) para as
+# repositórios não propagarem exceptions cruas para a UI.
+# Ver a issue de Sprint 0 "Configurar camada de rede".

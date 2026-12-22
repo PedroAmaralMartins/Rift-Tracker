@@ -1,0 +1,283 @@
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/spacing_lg">
+
+        <ImageView
+            android:id="@+id/ivSummonerIcon"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:background="@drawable/bg_skeleton"
+            android:contentDescription="@string/summoner_icon"
+            android:scaleType="centerCrop"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvSummonerLevel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_badge"
+            android:paddingHorizontal="@dimen/spacing_sm"
+            android:paddingVertical="@dimen/spacing_xxs"
+            android:textColor="@color/rift_on_accent"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/ivSummonerIcon"
+            app:layout_constraintEnd_toEndOf="@id/ivSummonerIcon"
+            tools:text="743" />
+
+        <TextView
+            android:id="@+id/tvSummonerName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_lg"
+            android:textColor="@color/rift_on_surface"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toTopOf="@id/tvTagRegion"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/ivSummonerIcon"
+            app:layout_constraintTop_toTopOf="@id/ivSummonerIcon"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:text="Faker" />
+
+        <TextView
+            android:id="@+id/tvTagRegion"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textColor="@color/rift_on_surface_muted"
+            app:layout_constraintBottom_toBottomOf="@id/ivSummonerIcon"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@id/tvSummonerName"
+            app:layout_constraintTop_toBottomOf="@id/tvSummonerName"
+            tools:text="#KR1 · KR" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnFavorite"
+            style="?attr/materialButtonOutlinedStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_md"
+            android:text="@string/favorite"
+            android:textColor="@color/rift_on_surface"
+            app:icon="@drawable/ic_star_outline"
+            app:iconTint="@color/rift_on_surface"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/ivSummonerIcon"
+            app:strokeColor="@color/rift_hairline" />
+
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardRank"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_lg"
+            app:cardBackgroundColor="@color/rift_surface"
+            app:cardCornerRadius="@dimen/corner_lg"
+            app:cardElevation="0dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/btnFavorite"
+            app:strokeColor="@color/rift_hairline"
+            app:strokeWidth="1dp">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/spacing_lg">
+
+                <ImageView
+                    android:id="@+id/ivRankShield"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:contentDescription="@string/rank_icon"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/tvQueueName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/spacing_md"
+                    android:textColor="@color/rift_on_surface_muted"
+                    android:textSize="12sp"
+                    app:layout_constraintStart_toEndOf="@id/ivRankShield"
+                    app:layout_constraintTop_toTopOf="@id/ivRankShield"
+                    tools:text="Ranqueada Solo/Duo" />
+
+                <TextView
+                    android:id="@+id/tvRankTier"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_xs"
+                    android:background="@drawable/bg_badge"
+                    android:backgroundTint="@color/rank_diamond"
+                    android:paddingHorizontal="@dimen/spacing_md"
+                    android:paddingVertical="@dimen/spacing_xxs"
+                    android:textColor="@color/rift_on_accent"
+                    android:textStyle="bold"
+                    app:layout_constraintStart_toStartOf="@id/tvQueueName"
+                    app:layout_constraintTop_toBottomOf="@id/tvQueueName"
+                    tools:text="Diamante II" />
+
+                <TextView
+                    android:id="@+id/tvWinStreak"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/spacing_sm"
+                    android:text="🔥"
+                    android:visibility="gone"
+                    app:layout_constraintBottom_toBottomOf="@id/tvRankTier"
+                    app:layout_constraintStart_toEndOf="@id/tvRankTier"
+                    app:layout_constraintTop_toTopOf="@id/tvRankTier" />
+
+                <TextView
+                    android:id="@+id/tvPdl"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/rift_on_surface"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/ivRankShield"
+                    tools:text="68 PDL" />
+
+                <TextView
+                    android:id="@+id/tvRecord"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_lg"
+                    android:textColor="@color/rift_on_surface_muted"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/ivRankShield"
+                    tools:text="142V 118D · 260 partidas" />
+
+                <com.google.android.material.progressindicator.LinearProgressIndicator
+                    android:id="@+id/progressWinRate"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_sm"
+                    android:max="100"
+                    app:indicatorColor="@color/rift_win"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tvRecord"
+                    app:trackColor="@color/rift_loss"
+                    app:trackCornerRadius="4dp"
+                    app:trackThickness="8dp"
+                    tools:progress="55" />
+
+                <TextView
+                    android:id="@+id/tvWinRate"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_sm"
+                    android:textColor="@color/rift_win"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/progressWinRate"
+                    tools:text="↗ 55% de vitórias" />
+
+                <View
+                    android:id="@+id/dividerFlex"
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="@dimen/spacing_md"
+                    android:background="@color/rift_hairline"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tvWinRate" />
+
+                <TextView
+                    android:id="@+id/tvFlexQueue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_md"
+                    android:text="@string/queue_flex"
+                    android:textColor="@color/rift_on_surface_muted"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/dividerFlex" />
+
+                <TextView
+                    android:id="@+id/tvFlexTier"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/spacing_md"
+                    android:background="@drawable/bg_badge"
+                    android:backgroundTint="@color/rank_emerald"
+                    android:paddingHorizontal="@dimen/spacing_md"
+                    android:paddingVertical="@dimen/spacing_xxs"
+                    android:textColor="@color/rift_on_accent"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="@id/tvFlexQueue"
+                    app:layout_constraintStart_toEndOf="@id/tvFlexQueue"
+                    app:layout_constraintTop_toTopOf="@id/tvFlexQueue"
+                    tools:text="Esmeralda IV" />
+
+                <TextView
+                    android:id="@+id/tvFlexPdl"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/rift_on_surface"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="@id/tvFlexQueue"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="@id/tvFlexQueue"
+                    tools:text="31 PDL" />
+
+                <androidx.constraintlayout.widget.Group
+                    android:id="@+id/groupFlex"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:constraint_referenced_ids="dividerFlex,tvFlexQueue,tvFlexTier,tvFlexPdl" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:id="@+id/tvMatchHistoryTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xl"
+            android:text="@string/profile_last_matches"
+            android:textAppearance="@style/TextAppearance.RiftTracker.Title"
+            android:textColor="@color/rift_on_surface_muted"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/cardRank" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/matchList"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_md"
+            android:nestedScrollingEnabled="false"
+            android:overScrollMode="never"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvMatchHistoryTitle"
+            tools:itemCount="3"
+            tools:listitem="@layout/item_match" />
+
+        <include
+            android:id="@+id/matchEmptyState"
+            layout="@layout/view_empty_state"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvMatchHistoryTitle" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>

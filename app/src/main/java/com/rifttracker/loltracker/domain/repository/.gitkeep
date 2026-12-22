@@ -1,0 +1,3 @@
+# domain/repository
+# Interfaces (contratos) que a camada de UI/ViewModel usa, sem saber como os
+# dados são buscados. data/repository implementa essas interfaces.

@@ -1,0 +1,58 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 3,
+    "identityHash": "fb235708d16e21b2e9c20c31108a580e",
+    "entities": [
+      {
+        "tableName": "recent_searches",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`riotId` TEXT NOT NULL, `searchedAt` INTEGER NOT NULL, `profileIconUrl` TEXT, `rankTier` TEXT, `rankDivision` TEXT, `region` TEXT NOT NULL, PRIMARY KEY(`riotId`))",
+        "fields": [
+          {
+            "fieldPath": "riotId",
+            "columnName": "riotId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "searchedAt",
+            "columnName": "searchedAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "profileIconUrl",
+            "columnName": "profileIconUrl",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "rankTier",
+            "columnName": "rankTier",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "rankDivision",
+            "columnName": "rankDivision",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "region",
+            "columnName": "region",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "riotId"
+          ]
+        }
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, 'fb235708d16e21b2e9c20c31108a580e')"
+    ]
+  }
+}

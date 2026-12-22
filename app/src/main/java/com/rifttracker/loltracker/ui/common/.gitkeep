@@ -1,0 +1,3 @@
+# ui/common
+# Views e ViewHolders reutilizáveis entre telas (ex.: um badge de rank usado
+# tanto no perfil quanto no scoreboard da partida).

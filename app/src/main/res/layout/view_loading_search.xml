@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/txt_Title_load"
+        style="@style/TextAppearance.RiftTracker.Title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/spacing_xl"
+        android:text="@string/app_name"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/bottun_refresh_load"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/spacing_xl"
+        android:backgroundTint="@color/rift_surface"
+        android:text="@string/refresh"
+        android:textColor="@color/rift_on_surface"
+        app:icon="@drawable/ic_refresh"
+        app:iconTint="@color/rift_on_surface"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:strokeColor="@color/rift_surface_variant"
+        app:strokeWidth="1dp" />
+
+    <View
+        android:id="@+id/dividerHeader"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:layout_marginTop="@dimen/spacing_xl"
+        android:background="@color/rift_surface_variant"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/txt_Title_load" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/inputLayoutLoading"
+        style="@style/TextAppearance.RiftTracker.SheetTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/spacing_xl"
+        android:layout_marginTop="@dimen/spacing_xl"
+        android:enabled="false"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/dividerHeader"
+        app:startIconDrawable="@drawable/ic_search">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etLoadingQuery"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clickable="false"
+            android:focusable="false"
+            android:textColor="@color/rift_on_surface"
+            tools:text="Faker#KR1" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <TextView
+        android:id="@+id/tvSearchingLabel"
+        style="@style/TextAppearance.RiftTracker.SheetTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/Searching"
+        android:layout_marginTop="@dimen/spacing_xl"
+        app:layout_constraintStart_toStartOf="@+id/inputLayoutLoading"
+        app:layout_constraintTop_toBottomOf="@+id/inputLayoutLoading" />
+
+    <include
+        android:id="@+id/viewSkeleton"
+        layout="@layout/view_skeleton_row"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_md"
+        app:layout_constraintEnd_toEndOf="@id/inputLayoutLoading"
+        app:layout_constraintStart_toStartOf="@id/tvSearchingLabel"
+        app:layout_constraintTop_toBottomOf="@id/tvSearchingLabel" />
+</androidx.constraintlayout.widget.ConstraintLayout>

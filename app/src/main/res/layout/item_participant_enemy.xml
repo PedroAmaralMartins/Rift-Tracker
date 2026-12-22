@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/team_enemy"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingHorizontal="@dimen/spacing_md"
+    android:paddingVertical="@dimen/spacing_sm">
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/ivChampion"
+        style="@style/Widget.RiftTracker.Avatar.Medium"
+        android:contentDescription="@null" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/spacing_sm"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvPlayerName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textAppearance="@style/TextAppearance.RiftTracker.Body"
+            tools:text="Mieruko" />
+
+        <TextView
+            android:id="@+id/tvKda"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.RiftTracker.BodySmall"
+            tools:text="2/2/28" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/ivItem1"
+            style="@style/Widget.RiftTracker.ItemSlot"
+            android:contentDescription="@null" />
+
+        <ImageView
+            android:id="@+id/ivItem2"
+            style="@style/Widget.RiftTracker.ItemSlot"
+            android:layout_marginStart="@dimen/spacing_xxs"
+            android:contentDescription="@null" />
+
+        <ImageView
+            android:id="@+id/ivItem3"
+            style="@style/Widget.RiftTracker.ItemSlot"
+            android:layout_marginStart="@dimen/spacing_xxs"
+            android:contentDescription="@null" />
+
+        <ImageView
+            android:id="@+id/ivItem4"
+            style="@style/Widget.RiftTracker.ItemSlot"
+            android:layout_marginStart="@dimen/spacing_xxs"
+            android:contentDescription="@null" />
+
+        <ImageView
+            android:id="@+id/ivItem5"
+            style="@style/Widget.RiftTracker.ItemSlot"
+            android:layout_marginStart="@dimen/spacing_xxs"
+            android:contentDescription="@null" />
+
+        <ImageView
+            android:id="@+id/ivItem6"
+            style="@style/Widget.RiftTracker.ItemSlot"
+            android:layout_marginStart="@dimen/spacing_xxs"
+            android:contentDescription="@null" />
+    </LinearLayout>
+
+</LinearLayout>

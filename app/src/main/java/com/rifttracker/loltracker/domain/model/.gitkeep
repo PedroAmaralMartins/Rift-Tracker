@@ -1,0 +1,3 @@
+# domain/model
+# Models limpos, sem nada de Retrofit/Room/JSON, usados pela UI (ex.:
+# SummonerProfile, MatchSummary). É o que ViewModel e Fragment enxergam.

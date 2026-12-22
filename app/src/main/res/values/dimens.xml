@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="region_selector_item_size">56dp</dimen>
+    <dimen name="region_selector_item_margin">4dp</dimen>
+    <dimen name="region_selector_corner_radius">8dp</dimen>
+    <dimen name="region_selector_stroke_width">1dp</dimen>
+    <dimen name="region_selector_stroke_width_selected">2dp</dimen>
+    <dimen name="region_selector_text_size">13sp</dimen>
+    <dimen name="region_selector_list_padding">2dp</dimen>
+</resources>
